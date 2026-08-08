@@ -1,1 +1,2 @@
-print("hello AI")
+print("Hello AI!")
+print("I am learning Git.")
